@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup</title>
+    <style>
+        body { font-family: sans-serif; width: 250px; }
+        input { width: 100%; margin-bottom: 8px; }
+        button { width: 100%; }
+        ul { padding: 10px; }
+        li { display: flex; justify-content: space-between; padding: 5px; font-size: medium; }
+        .remove-btn { width: 10%; height: 30%; opacity: 0; transition: opacity 0.15s ease; }
+        li:hover .remove-btn { opacity: 1; }
+    </style>
+</head>
+<body>
+    <h3>Blocked Companies</h3>
+    
+    <input id="companyInput" placeholder="Add Company..."/>
+    <button id="addBtn">Add</button>
+
+    <ul id="companyList"></ul>
+
+    <script src="popup.js"></script>
+</body>
+</html>
